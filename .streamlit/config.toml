@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+baseFontSize = 18
+primaryColor = "#24649A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F6FA"
+textColor = "#172E44"
+borderColor = "#D4E3ED"
+
+[browser]
+gatherUsageStats = false
